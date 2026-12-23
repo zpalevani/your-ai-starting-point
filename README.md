@@ -22,7 +22,7 @@ You get three resources from a short list of 20, each with a line on why it's wo
 1. **Your goal counts most.** A great resource for the wrong goal is still the wrong resource.
 2. **No surprise code.** If something needs more code than you're comfortable with, it's left out.
 3. **Honest labels.** If a pick is a stretch, takes longer than you have, or isn't a direct match, the page says so.
-4. **Nobody paid to be here.** One of the 20 is my own workshop, [The New Hire](https://github.com/zpalevani/the-new-hire), and it's labeled with my name.
+4. **Nobody paid to be here.** One of the 20 is my own interactive tool, [Should AI Make This Decision?](https://zarapalevani.com/should-ai-make-decision/), and it's labelled with my name.
 
 The matching is a simple points system. No AI picks your results.
 
