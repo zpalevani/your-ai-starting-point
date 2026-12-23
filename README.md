@@ -3,9 +3,9 @@
 
 Everyone says, "You need to learn AI." Nobody tells you where to start.
 
-You wouldn't hand every new hire the same onboarding plan. An ops manager and a software engineer need different first weeks. So why does everyone get the same AI advice?
+AI advice can feel overwhelming when you're starting out. Someone exploring AI for everyday tasks needs different resources from someone who wants to build AI tools.
 
-This is a small interactive page that gives you a first week that fits.
+This interactive page helps anyone find a practical starting point.
 
 ---
 
