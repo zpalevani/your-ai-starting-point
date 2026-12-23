@@ -10,12 +10,12 @@ window.STARTING_POINT = {
 
   questions: [
     {
-      id: 'role', text: 'Which is closest to what you do?',
+      id: 'role', text: 'What would you most like to explore with AI?',
       answers: [
-        { value: 'ops', label: 'Operations, business or people management' },
-        { value: 'creative', label: 'Marketing, content or design' },
-        { value: 'technical', label: 'Software, data or IT' },
-        { value: 'learner', label: 'Studying or changing careers' }
+        { value: 'ops', label: 'Organising everyday life, work or a business' },
+        { value: 'creative', label: 'Writing, art or creative projects' },
+        { value: 'technical', label: 'Technology, coding or data' },
+        { value: 'learner', label: 'I’m curious and just want to explore AI' }
       ]
     },
     {
@@ -29,11 +29,11 @@ window.STARTING_POINT = {
     {
       id: 'goal', text: 'What do you want most right now?',
       answers: [
-        { value: 'everyday', label: 'Better results in my everyday work', summary: 'get better results in your everyday work' },
-        { value: 'automate', label: 'To hand off repetitive work', summary: 'hand off repetitive work' },
-        { value: 'create', label: 'Better design and content', summary: 'make better design and content' },
-        { value: 'lead', label: 'To decide where AI belongs in my team', summary: 'decide where AI belongs in your team' },
-        { value: 'build', label: 'To learn how AI agents are built', summary: 'learn how AI agents are built' }
+        { value: 'everyday', label: 'Make everyday tasks easier', summary: 'make everyday tasks easier' },
+        { value: 'automate', label: 'Save time on repetitive tasks', summary: 'save time on repetitive tasks' },
+        { value: 'create', label: 'Create writing, images or other content', summary: 'create writing, images or other content' },
+        { value: 'lead', label: 'Understand when AI should help make decisions', summary: 'understand when AI should help with decisions' },
+        { value: 'build', label: 'Learn how AI tools and agents are built', summary: 'learn how AI tools and agents are built' }
       ]
     },
     {
@@ -56,10 +56,10 @@ window.STARTING_POINT = {
 
   resources: [
     {
-      title: 'The New Hire', by: 'Zara Palevani', format: 'Workshop, about 5 hours',
-      url: 'https://github.com/zpalevani/the-new-hire',
-      why: 'You already know how to onboard people. This does the same for an AI agent: an SOP, an approval matrix and a performance review. The agent writes the code. You’re the manager, not the typist.',
-      roles: ['ops', 'learner'], goals: ['automate', 'lead', 'build'], level: 0, time: 1, code: 0
+      title: 'Should AI Make This Decision?', by: 'Zara Palevani', format: 'Interactive tool, about 5 minutes',
+      url: 'https://zarapalevani.com/should-ai-make-decision/',
+      why: 'Answer six questions to explore which tasks AI can handle, when people should approve, and what should stay a human decision.',
+      roles: ['ops', 'creative', 'technical', 'learner'], goals: ['everyday', 'automate', 'lead'], level: 0, time: 0, code: 0
     },
     {
       title: 'A framework for determining when AI can make decisions', by: 'MIT Sloan', format: 'Article, 5 minutes',
